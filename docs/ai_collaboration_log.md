@@ -1,0 +1,29 @@
+# AI collaboration log
+
+How AI (Claude, used through Claude Code with the Databricks CLI) was used in this project – and where human
+judgement, verification and accountability came in. Kept honest on purpose: AI did much of the building;
+the analyst framed the questions, made the judgement calls and checked the results.
+
+**Key:** 🤖 AI did it · 🧑 analyst decided/did it · 🤝 together · ✅ verified by
+
+| Date | Task | 🤖 AI did | 🧑 Analyst decided / did | Verification and what it caught |
+|---|---|---|---|---|
+| 2026-12-02 | Tooling | Installed and configured the Databricks CLI; set up the token securely | Chose the auth method; approved environment changes | ✅ `current-user me` returned the expected user |
+| 2026-12-03 | Data profile (2.2) | Profiled all 232 columns in one query; checked skip logic, duplicates, blank rows | Reviewed findings | Caught: blanks stored as `' '`, 1,076 empty responses, `'Niether'` typo, non-answers inside scales |
+| 2026-12-03 | Scope (1.2) | Explained scoping; proposed structure | Named the stakeholder and decision (Secretary; target wellbeing budget) | – |
+| 2026-12-04 | Burnout KPI | Calculated the KPI under different denominators | Chose `q34` as the direct burnout measure | **Denominator choice changed the answer from 30.6% to 45.1%.** Analyst's first choice excluded neutral answers; corrected to "all valid answers" → 30.6% (n=144,583) |
+| 2026-12-04 | Outcome vs drivers | Mapped analyst's ideas to questionnaire items | Brainstormed drivers (workload, priorities, clarity, support) | Caught **circular reasoning risk**: drivers can't also be used to measure burnout |
+| 2026-12-06 | At-risk flag | Ran a sensitivity check of 4 support rules | Chose agency care (`q29d`) because the Secretary can act on it; wrote the limitation | Flag size ranged **2.0%–6.6%** with one rule change; final 5.9% (8,350 of 141,941). Hand-checks: totals add to 149,668; either = agency + supervisor − both |
+| 2026-12-06 | Claims check | Posed which claims the flag supports | Identified the only valid claim (descriptive, not causal or program-evaluation) | – |
+| 2026-12-06 | Driver SQL | Reviewed the analyst's query; reran it | Wrote the driver query (CTE + CASE) | **Silent bug:** `'Strongly Agree'` (capital A) matched no rows, no error – understated the gap (33.6 vs 58.1 points). Caught by reconciling to the known 44,234 burnt-out total |
+| 2026-12-06 | Driver ranking | Ranked 5 drivers; flagged item direction (`q30d` reversed) and overlap | Chose the candidate drivers | First row matched the analyst's own query exactly |
+| 2026-12-08 | Load check (2.1) | Compared table columns to the data dictionary | – | 232 = 232, same order |
+| 2026-12-08 | Non-APS check | Compared questionnaire options, dictionary values and row count | – | AI first said `q4@` had no blanks; the query showed **10** – corrected. Conclusion unchanged (inference) |
+| 2026-12-08 | DQ log review | Re-queried a small-group example before publishing | – | AI had quoted "Small × SES = 1" from a subset (blank rows only); the real count is **167** – corrected |
+
+## Patterns so far
+- **AI was fastest at:** profiling hundreds of columns, writing and running SQL, sensitivity checks, searching documentation.
+- **Human judgement was essential for:** the stakeholder and decision, which item measures burnout, what counts as
+  "low support", which claims the data can support.
+- **Verification caught errors from both sides:** the analyst's denominator and label errors, and an AI misreading
+  (`q4@` blanks). Reconciling to known totals was the most effective check.

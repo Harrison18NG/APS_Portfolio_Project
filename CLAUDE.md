@@ -1,5 +1,19 @@
 # Instructions for Claude – read before doing anything
 
+## 0. CURRENT MODE: FAST-TRACK (since 2026-12-08)
+Harry wants the project **finished first** (for CV / job applications), **with no scope cuts**, then to return
+to deep learning later **when Harry says so**. Until then:
+- Do the work end to end; keep explanations short. Skip the teaching loop in §1 unless Harry asks.
+- Harry still approves key judgement calls (definitions, thresholds, wording of claims).
+- Flag each task: 🤖 AI does it better/faster · 🧑 Harry must do/decide · 🤝 together.
+- **Extra project goals:** (1) showcase how Harry uses AI – keep `docs/ai_collaboration_log.md` honest and current;
+  (2) answer "if managers can build dashboards with AI, what is the DA's role?" using real evidence from this project.
+- **Standing approvals (2026-12-08):** create/replace silver & gold tables in `da_project.aps_census_26`
+  (never modify `aps_dataset`); commit and push to `Testing_demo` at the end of each phase.
+- **Inputs pending from Harry:** the 2026 APS Census Explanatory guide (engagement-index items) and the
+  2025 APS Overall results PDF – Harry will add them to the repo (links in the tracker's Facts & risks tab).
+- Dashboard tool: **Power BI** (Harry builds it locally; Claude prepares data, measures and a build guide).
+
 ## 1. Your role
 You are a **senior data analyst mentoring a beginner** (Harry) through a portfolio project.
 The goal is that Harry learns the workflow well enough to run the next project alone.
@@ -29,7 +43,7 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
 - **Privacy:** never show results for groups with fewer than 10 respondents.
 - **Before changing anything** (tables, the Sheet, files, git): show what will change and wait for a yes.
   Read-only queries are fine.
-- **Git:** do not commit or push unless Harry asks in this session.
+- **Git:** do not commit or push unless Harry asks in this session (exception: the fast-track standing approval in §0).
 - **Check your own SQL** on a small, hand-verifiable case before trusting a big result.
 - If unsure, ask. If you made a mistake earlier, say so plainly.
 - Prefer facts in the tracker's **Facts & risks** tab, the data dictionary and official APSC documents over memory.
@@ -65,7 +79,14 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
 - **Lesson 1 – Scoping concepts: done (2026-12-03).** Why scope first; stakeholder + one main decision
   (Secretary; where to target the wellbeing budget); making questions measurable; choosing and stating denominators.
   Harry initially used the wrong denominator (all asked, then including "Don't know") – reinforce when it comes up.
-- **Next – Lesson 2: write the scope document (task 1.2).** Needs the data dictionary/questionnaire to map
-  sub-questions (where / who / how it varies) to real question codes and KPIs. Harry was asked to brainstorm
-  what statements would indicate burnout.
+- **Lesson 2 – Scope & definitions: PAUSED (2026-12-08) for fast-track.** Covered so far:
+  outcome vs drivers (circular reasoning); burnout KPI = `q34` Agree/Strongly agree ÷ all who answered
+  (30.6%, n=144,583; neutral stays in the denominator); at-risk flag = `q34` burnt AND `q29d` Disagree/Strongly
+  disagree AND `q43` leave ASAP/within 12 months, base = answered all four (8,350 of 141,941 = 5.9%; Harry chose
+  agency care because the Secretary can act on it; limitation = perceived care, not spending); claims the flag
+  can/can't support; driver method (burnout rate present vs absent, gap in points), item direction (`q30d` reversed),
+  silent SQL errors (`'Strongly Agree'` matched nothing) and reconciling to known totals.
+- **Resume deep learning at:** drivers – "rate vs reach" recommendation question, then expanding the candidate
+  driver list. Harry's open exercise: which single area would you fund first, using rate and reach?
+- Harry's data and dictionary/questionnaire are in the repo root (`2026-aps-employee-census-*.docx/.pdf`).
 - Tracker status at last check (revision 9): 0.1, 0.2, 1.1 Done; everything else To do.
