@@ -20,6 +20,9 @@ the analyst framed the questions, made the judgement calls and checked the resul
 | 2026-12-08 | Load check (2.1) | Compared table columns to the data dictionary | – | 232 = 232, same order |
 | 2026-12-08 | Non-APS check | Compared questionnaire options, dictionary values and row count | – | AI first said `q4@` had no blanks; the query showed **10** – corrected. Conclusion unchanged (inference) |
 | 2026-12-08 | DQ log review | Re-queried a small-group example before publishing | – | AI had quoted "Small × SES = 1" from a subset (blank rows only); the real count is **167** – corrected |
+| 2026-12-08 | Silver layer (3.1) | Generated the cleaning SQL from the profiled answer sets (98 scales scored 0–100); built the table | Approved cleaning rules (DQ log) | Reconciled: 148,592 rows = 149,668 − 1,076; 44,234 burnt of 144,583 valid (unchanged); typo count 0; non-answers scored NULL. AI's first two generator versions had syntax bugs (comment swallowing a comma; empty shell variables) – caught by the failed build, fixed before any numbers were used |
+| 2026-12-08 | Gold layer (3.4, 4.1–4.3) | Built burnout, at-risk, driver and wellbeing tables with n<10 suppression and ranking | Driver list: analyst's 5 candidates kept and flagged; AI proposed 22 more for review | Analyst's 5 drivers matched the earlier hand-written query exactly. AI noticed a 10-person "Not stated" group ranking #1 and excluded non-stated groups from ranking (still shown) |
+| 2026-12-08 | At-risk base | Applied the analyst's definition literally (base = answered q34, q29d, q43) | – | Changed n from 141,941 to 142,221 (8,369 at risk, still 5.9%) – documented rather than silently changed |
 
 ## Patterns so far
 - **AI was fastest at:** profiling hundreds of columns, writing and running SQL, sensitivity checks, searching documentation.

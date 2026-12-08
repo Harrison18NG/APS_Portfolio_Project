@@ -62,6 +62,8 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
   and jobs APIs are **not** in the token's scopes – use SQL (`SHOW`, `information_schema`) instead,
   or ask Harry for a token with more scopes.
 - **Raw table:** `da_project.aps_census_26.aps_dataset` – 149,668 rows, 232 columns, all `string`.
+- **Built (2026-12-08):** `silver_responses` (148,592 rows) and gold tables `gold_burnout_by_group`, `gold_at_risk_by_group`,
+  `gold_driver_ranking`, `gold_wellbeing_by_group` – SQL in `sql/02`–`06`. Engagement index waits for the Explanatory guide PDF.
 
 ## 5. Known data-quality facts (profiled 2026-12-03 – recheck if the table changes)
 - Missing answers are a single space `' '`, not NULL (230 columns; zero NULLs).
@@ -82,7 +84,7 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
 - **Lesson 2 – Scope & definitions: PAUSED (2026-12-08) for fast-track.** Covered so far:
   outcome vs drivers (circular reasoning); burnout KPI = `q34` Agree/Strongly agree ÷ all who answered
   (30.6%, n=144,583; neutral stays in the denominator); at-risk flag = `q34` burnt AND `q29d` Disagree/Strongly
-  disagree AND `q43` leave ASAP/within 12 months, base = answered all four (8,350 of 141,941 = 5.9%; Harry chose
+  disagree AND `q43` leave ASAP/within 12 months, base = answered all four (8,350 of 141,941 = 5.9% in the lesson; the gold table uses base = answered q34, q29d, q43 → 8,369 of 142,221 = 5.9%; Harry chose
   agency care because the Secretary can act on it; limitation = perceived care, not spending); claims the flag
   can/can't support; driver method (burnout rate present vs absent, gap in points), item direction (`q30d` reversed),
   silent SQL errors (`'Strongly Agree'` matched nothing) and reconciling to known totals.
