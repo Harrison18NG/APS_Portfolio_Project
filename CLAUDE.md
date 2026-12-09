@@ -68,7 +68,8 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
   (p.14) → 73.95, n=145,110, vs 74 published. Harry added `2026 Explanatory guide.pdf` and `2025 APS Overall results.pdf`
   (2025: engagement 75, burnout 28%).
 - **2025 comparison (2026-12-09):** `docs/06_comparison_2025.md`, `analysis/compare_2025.py`. 60/61 items slightly lower – real vs method
-  difference unresolved until Harry adds `2026 APS Overall results.pdf` (Facts & risks row 5).
+  difference **resolved**: Harry added `2026 APS Overall results.pdf`; our 2026 % positive = published on 61/61 items → dip is real.
+- **Insights summary draft:** `docs/07_insights_summary.md` – awaiting Harry's sign-off on each ☐ claim and the recommendation.
 
 ## 5. Known data-quality facts (profiled 2026-12-03 – recheck if the table changes)
 - Missing answers are a single space `' '`, not NULL (230 columns; zero NULLs).

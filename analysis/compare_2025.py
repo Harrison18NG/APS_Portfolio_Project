@@ -19,6 +19,7 @@ Method (2026 side, chosen to match how the 2025 report presents figures)
 Usage:  python3 analysis/compare_2025.py
 """
 import csv, json, subprocess
+from decimal import Decimal, ROUND_HALF_UP
 from collections import defaultdict
 
 SILVER = 'da_project.aps_census_26.silver_responses'
@@ -42,6 +43,10 @@ def query(sql):
     out = subprocess.run(['databricks', 'experimental', 'aitools', 'tools', 'query', sql, '-o', 'json'],
                          capture_output=True, text=True, check=True).stdout
     return json.loads(out)
+
+
+def round_half_up(x):  # APSC rounds .5 up; Python's round() rounds .5 to even (86.5 -> 86), which caused 1-pt mismatches
+    return int(Decimal(str(x)).quantize(Decimal('1'), rounding=ROUND_HALF_UP))
 
 
 def norm(s):  # the 2025 PDF uses an en dash where the 2026 data uses a hyphen
@@ -68,9 +73,9 @@ rows = []
 
 def add(item, measure, category, wording, v25, n26, k26=None, value26=None):
     v26 = value26 if value26 is not None else 100 * k26 / n26
-    change = round(v26) - v25
+    change = round_half_up(round(v26, 6)) - v25
     rows.append(dict(item=item, measure=measure, category=category, wording=wording, value_2025=v25,
-                     value_2026=round(v26, 1), value_2026_rounded=round(v26), change_pts=change, n_2026=n26,
+                     value_2026=round(v26, 1), value_2026_rounded=round_half_up(round(v26, 6)), change_pts=change, n_2026=n26,
                      flag='5+ pts (worth attention)' if abs(change) >= 5 else
                           '2-4 pts' if abs(change) >= 2 else 'within rounding (0-1)'))
 

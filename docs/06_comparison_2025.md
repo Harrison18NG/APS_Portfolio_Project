@@ -6,32 +6,33 @@ transcribed to `data/reference/aps_2025_overall_highlights.csv` with PDF page nu
 ## Bottom line
 - **Burnout is up slightly:** 28% (2025) → **30.6%** (2026). Because the 2025 figure is the sum of two rounded numbers (7% + 21%),
   the true change is somewhere between about **+1.6 and +3.6 points** – **below** the report's own 5-point "worthy of attention" line.
-- **Engagement index 75 → 74 (−1).** Our 2026 figure (73.95) matches the published 2026 index of 74 (tracker Facts & risks row 5).
+- **Engagement index 75 → 74 (−1).** Our 2026 figure (73.95) matches the published 2026 index of 74 (2026 APS Overall results, p.3: "74, −1 from 2025").
 - **Other wellbeing measures are flat (+1 point each):** stress 28 → 28.7%, emotionally demanding 27 → 28.0%,
   fair/poor health 16 → 16.7%, workload well above capacity 17 → 17.6%, want to leave within 12 months 29 → 29.6%.
-- **A broad, small dip in % positive:** **60 of 61** matched agree-scale items are lower in 2026 (mean −1.8 pts, range −4.7 to +0.9).
+- **A broad, small dip in % positive:** **60 of 61** matched agree-scale items are lower in our unrounded 2026 figures
+  (mean −1.8 pts, range −4.7 to +0.9); the published 2026 report shows 56 down and 5 unchanged (whole numbers).
   Largest falls: fair pay (66 → 61.3), agency inspires me (67 → 63.4), job security (86 → 82.2), change managed well (48 → 43.6),
   **agency cares about my wellbeing (69 → 65.2)** – the last is part of our at-risk definition and the 5th-largest burnout driver.
 - **Only one item reaches the 5-point line** (fair pay, −5 after rounding; −4.7 unrounded) – so this is a pattern of small drops,
   not a single big change.
 
+## Validation against the published 2026 report ✔ (resolved 2026-12-09)
+`2026 APS Overall results.pdf` (APSC Highlights Report, APS Overall excl. non-APS) was added to check our 2026 numbers:
+- **Responses: 149,668** – exactly the raw row count of `aps_dataset`.
+- **All 61 matched items: our % positive = the published % positive** (whole numbers, 61 of 61) – see
+  `data/reference/aps_2026_published_check.csv`. Burnout categories match too (Strongly agree 8%, Agree 22%).
+- **The published report shows the same dip:** 56 of 61 items down vs 2025, 5 unchanged, none up.
+- So the denominator assumption holds, our method reproduces APSC's, and **the broad small decline is real**, not a method artefact.
+- Bug caught on the way: Python's `round()` rounds .5 to the nearest even number (86.5 → 86); APSC rounds .5 up. Five items
+  looked 1 point off until the script used round-half-up on unrounded values (also avoiding double rounding).
+
 ## What we can and can't claim
 | Claim | Supported? |
 |---|---|
 | "Burnout is slightly higher than in 2025 (about +2 to +3 points)" | ✔ with the rounding caveat |
-| "Engagement fell by 1 point" | ✔ matches the published 2026 index |
-| "Staff views of their agency fell across the board" | ⚠ **not yet** – see open check below |
+| "Engagement fell by 1 point (75 → 74)" | ✔ published figures |
+| "Views of the agency fell slightly but almost across the board (56 of 61 items down, none up)" | ✔ confirmed by the published 2026 report |
 | "Burnout rose *because* agency care fell" | ✘ two survey years, no causal design |
-
-## Open check – is the across-the-board dip real or a method difference? (🧑 needs the 2026 Overall results PDF)
-Rounding cannot explain it: rounding errors go both ways, and 60 of 61 items moved down. Two explanations remain:
-1. **Real change** – supported by the published engagement index also falling 75 → 74.
-2. **Method difference** – the 2025 figures are APSC's full processed data ("APS Overall excl. non-APS"); ours are the open
-   dataset (no non-APS group found – DQ log, an inference), and APSC may handle blanks/non-answers differently (**assumption**:
-   same denominators as ours, inferred because 2025 category %s sum to ~100 with no blank category; the report doesn't say).
-
-**How to settle it:** add `2026 APS Overall results.pdf` (Facts & risks row 5). If its item %s match ours (within ±1), the dip is real
-and the method is the same; if they are systematically higher, the gap is method and only the published-vs-published comparison is valid.
 
 ## Method
 - Agree-scale items: % Agree + Strongly agree ÷ everyone who gave a scale answer (blanks, "Do not know", "Not applicable" excluded).
