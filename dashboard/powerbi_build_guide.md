@@ -4,7 +4,7 @@
 
 ## 0. What you need
 - Power BI Desktop (Windows, free).
-- The four CSV files in `data/gold/` – download the repo (GitHub → **Code → Download ZIP**) or the folder.
+- The five CSV files in `data/gold/` – download the repo (GitHub → **Code → Download ZIP**) or the folder.
   They are exports of the gold tables, already aggregated and with n<10 suppressed – **no calculation of rates happens in Power BI**,
   so every number on the dashboard matches a gold table by construction.
 
@@ -14,10 +14,11 @@
 | `gold_at_risk_by_group.csv` | group (115) | as above + `at_risk_pct`, `n_at_risk`, `sens_both_low_pct`, `sens_either_low_pct` |
 | `gold_driver_ranking.csv` | workplace condition (27) | `driver`, `theme`, `gap_pts`, `reach_pct`, `burnout_pct_present/absent`, `rank_by_gap` |
 | `gold_wellbeing_by_group.csv` | group (115) | `burnout_pct`, `stress_pct`, `demanding_pct`, `fair_poor_health_pct`, `q34_*` counts |
+| `gold_engagement_by_group.csv` | group (115) | `n_complete`, `engagement_index` (0–100 score, **not a %**), `say_score`, `stay_score`, `strive_score`, `engagement_burnt`, `engagement_not_burnt`, `burnout_pct`, `rank_lowest_in_breakdown` |
 
 ## 1. Load the data (5 min)
 1. **Home → Get data → Text/CSV** → pick each file → **Transform Data** (not Load).
-2. In Power Query, for each of the three `*_by_group` tables add a readable group label:
+2. In Power Query, for each of the four `*_by_group` tables add a readable group label:
    **Add Column → Custom Column**, name `group_label`:
    ```
    Text.Combine(List.Select({[agency_size], [classification], [age_band], [gender]}, each _ <> "All"), " · ")
@@ -48,10 +49,13 @@ CALCULATE ( MAX ( gold_at_risk_by_group[n_at_risk] ), gold_at_risk_by_group[brea
 Top Driver Gap (pts) =
 CALCULATE ( MAX ( gold_driver_ranking[gap_pts] ), gold_driver_ranking[rank_by_gap] = 1 )
 
+Engagement Index =
+CALCULATE ( MAX ( gold_engagement_by_group[engagement_index] ), gold_engagement_by_group[breakdown] = "Overall" )
+
 Burnout % (selected) = DIVIDE ( MAX ( gold_burnout_by_group[burnout_pct] ), 100 )
 At-risk % (selected) = DIVIDE ( MAX ( gold_at_risk_by_group[at_risk_pct] ), 100 )
 ```
-Format the `%` measures as **Percentage, 1 decimal**; staff counts as **Whole number with thousands separator**.
+Format the `%` measures as **Percentage, 1 decimal**; `Engagement Index` as **Decimal, 1 place** (it is a score out of 100, not a percentage); staff counts as **Whole number with thousands separator**.
 
 ## 3. Pages (90 min)
 
@@ -88,7 +92,19 @@ Add `n_valid` to **Tooltips** on every bar – a reader should always be able to
 | 100% stacked bar – "How people answered 'I feel burned out'" | Y: `group_label`, X: `q34_strongly_agree` … `q34_strongly_disagree` | `breakdown` = Classification |
 | Text box (sensitivity) | "At-risk = 5.9%. If supervisor care must also be low: 2.0%; if either: 6.6%." | – |
 
-### Page 4 (optional, recommended for the portfolio) – "How this was built"
+### Page 4 – Engagement: "Are burnt-out staff still engaged?"
+| Visual | Fields | Filters |
+|---|---|---|
+| Card | `Engagement Index` (expected **74.0**), subtitle "APS overall, score 0–100 (published: 74)" | – |
+| Bar – "Engagement by classification" | Y: `classification`, X: `engagement_index`, Tooltips: `n_complete` | `breakdown` = Classification |
+| Clustered bar – "Say · Stay · Strive" | Y: `group_label`, X: `say_score`, `stay_score`, `strive_score` | `breakdown` = Classification, `suppressed` = False |
+| Clustered bar – "Engagement: burnt out vs not" | Y: `group_label`, X: `engagement_burnt`, `engagement_not_burnt` | slicer on `breakdown` |
+| Scatter – "Burnout vs engagement by group" | X: `burnout_pct`, Y: `engagement_index`, Size: `n_complete`, Details: `group_label` | `breakdown` = Classification x Age, `suppressed` = False |
+| Text box | "Engagement index = mean of 10 Say/Stay/Strive items scored 0–100, people who answered all 10 (APSC method, Explanatory guide p.14). Say/Stay/Strive splits are our own breakdown." | – |
+
+Set the X-axis of every engagement bar to start at **0** (or state clearly that it doesn't) – the groups differ by a few points and a cropped axis exaggerates that.
+
+### Page 5 (optional, recommended for the portfolio) – "How this was built"
 Text + simple table from `docs/ai_collaboration_log.md`: *what AI did · what I decided · what verification caught*
 (e.g. denominator choice 30.6% vs 45.1%; silent `'Strongly Agree'` bug; at-risk range 2.0–6.6%).
 
@@ -100,6 +116,9 @@ Text + simple table from `docs/ai_collaboration_log.md`: *what AI did · what I 
 | EL burnout | **34.1%** |
 | Top driver gap (unrealistic time pressures) | **58.1 pts** (68.2% vs 10.1%) |
 | Non-binary at-risk | **11.5%** |
+| Engagement index (overall) | **74.0** (n = 145,110 who answered all 10 items; published APS figure 74) |
+| SES engagement | **85.3** |
+| Engagement, burnt out vs not | **67.2** vs **77.0** |
 
 Take screenshots of each page (**File → Export → PDF** or Windows Snipping Tool) into `dashboard/screenshots/` and save the
 `.pbix` as `dashboard/APS_Workforce_Health.pbix`.

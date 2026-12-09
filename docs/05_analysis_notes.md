@@ -71,6 +71,26 @@ For comparison, top workload drivers: Cohen's h **1.21–1.30 (large)**; agency 
 - **Wellbeing is not one thing.** SES: lowest burnout (26.0%) but highest stress (33.7% always/often) and emotional demand (39.0%),
   and the best self-rated health (9.4% fair/poor vs 16.7% overall). Gender-diverse staff: worst on all four measures (fair/poor health 35–38%).
 
+## Engagement (3.2–3.3) – `gold_engagement_by_group`
+Method from the 2026 Explanatory guide (p.9 items, p.14 scoring): 10 Say/Stay/Strive items (`q18a`–`f`, `q19a`–`d`) scored 0–100,
+averaged per person, only people who answered all 10; group score = mean of person scores. **Index scores are not percentages.**
+
+| Group | Engagement index | n (answered all 10) |
+|---|---|---|
+| **APS overall** | **74.0** (73.95; published 74 ✔) | 145,110 |
+| SES | 85.3 | 3,374 |
+| EL | 74.5 | 50,389 |
+| Trainee/Graduate/Cadet/APS | 73.3 | 91,337 |
+| Burnt out (`q34` Agree/Strongly agree) | 67.2 | – |
+| Not burnt out (neutral or disagree) | 77.0 | – |
+| Non-binary / "I use a different term" | 70.6 / 63.2 | 854 / 227 |
+
+- Burnt-out staff score about **10 points lower** on engagement – an association, not a cause.
+- **EL is the odd one out:** highest burnout (34.1%) but engagement at average (74.5) – consistent with committed staff
+  working beyond capacity (inference; not tested).
+- SES is highest on both engagement and the stress/demand measures (see sub-question 3) – a good interview talking point.
+- Say/Stay/Strive sub-scores are our own split on the same base, **not** official APSC indices.
+
 ## Caveats
 1. Cross-sectional survey – associations, not causes; burnt-out people may also rate conditions worse.
 2. Drivers overlap (workload items move together) – gaps are not additive.

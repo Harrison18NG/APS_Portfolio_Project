@@ -26,6 +26,7 @@ the analyst framed the questions, made the judgement calls and checked the resul
 | 2026-12-09 | Decisions (4.2) | Proposed gap vs reach ranking | **Chose to lead with gap**, grouped by theme; approved the 27-item driver list and the at-risk base | – |
 | 2026-12-09 | Stats test (4.3) | Wrote `analysis/stats_tests.py` (chi-square, Cramér's V, risk difference CI, Cohen's h) | – | Showed demographic gaps are significant but **small** (V ≤ 0.08), while workload gaps are **large** (h ≈ 1.3) – the large-n risk in the plan, handled with effect sizes |
 | 2026-12-09 | Power BI kit (M5) | Exported gold tables to CSV; wrote the build guide, DAX measures and QA list | Builds the dashboard in Power BI Desktop | QA numbers in the guide re-checked against the exported CSVs |
+| 2026-12-09 | Engagement index (3.2–3.3) | Read the guide's item list from a page image (the PDF text layer missed it); mapped items to `q18`/`q19` codes; built `gold_engagement_by_group` | Supplied the Explanatory guide and 2025 results PDFs | **Reconciled 73.95 to the published 74** (n=145,110); all breakdowns sum to 145,110 |
 
 ## Patterns so far
 - **AI was fastest at:** profiling hundreds of columns, writing and running SQL, sensitivity checks, searching documentation.

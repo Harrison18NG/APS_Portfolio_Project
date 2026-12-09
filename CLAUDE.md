@@ -63,7 +63,10 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
   or ask Harry for a token with more scopes.
 - **Raw table:** `da_project.aps_census_26.aps_dataset` – 149,668 rows, 232 columns, all `string`.
 - **Built (2026-12-08):** `silver_responses` (148,592 rows) and gold tables `gold_burnout_by_group`, `gold_at_risk_by_group`,
-  `gold_driver_ranking`, `gold_wellbeing_by_group` – SQL in `sql/02`–`06`. Engagement index waits for the Explanatory guide PDF.
+  `gold_driver_ranking`, `gold_wellbeing_by_group` – SQL in `sql/02`–`06`.
+- **Built (2026-12-09):** `gold_engagement_by_group` (`sql/07`) – items `q18a`–`f`, `q19a`–`d` (Explanatory guide p.9), APSC method
+  (p.14) → 73.95, n=145,110, vs 74 published. Harry added `2026 Explanatory guide.pdf` and `2025 APS Overall results.pdf`
+  (2025: engagement 75, burnout 28% – its denominator not yet checked).
 
 ## 5. Known data-quality facts (profiled 2026-12-03 – recheck if the table changes)
 - Missing answers are a single space `' '`, not NULL (230 columns; zero NULLs).
