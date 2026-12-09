@@ -44,6 +44,8 @@ aps_dataset (raw, 149,668 rows × 232 text columns – never modified)
 | 5. Analysis notes – findings, statistics, caveats | [`docs/05_analysis_notes.md`](docs/05_analysis_notes.md) |
 | 6. 2025 comparison and validation | [`docs/06_comparison_2025.md`](docs/06_comparison_2025.md) |
 | 7. Insights summary for the Secretary | [`docs/07_insights_summary.md`](docs/07_insights_summary.md) |
+| Interview prep – 12 likely questions with model answers | [`docs/08_interview_prep.md`](docs/08_interview_prep.md) |
+| Reproducibility – run order and checkpoints | [`docs/09_reproducibility.md`](docs/09_reproducibility.md) |
 | Dashboard | [`dashboard/powerbi_build_guide.md`](dashboard/powerbi_build_guide.md) – *screenshots to be added* |
 
 ### Reproduce
