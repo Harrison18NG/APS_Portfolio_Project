@@ -30,6 +30,7 @@ the analyst framed the questions, made the judgement calls and checked the resul
 | 2026-12-09 | 2025 comparison (6.1) | Transcribed 2025 figures with page refs; matched 61 items to 2026 codes word for word; wrote `analysis/compare_2025.py` | Asked that the denominator be checked before any change was claimed | Bounded the burnout change for rounding (+1.6 to +3.6); **flagged that 60 of 61 items dipping is a pattern to verify, not yet a finding** – needs the published 2026 report |
 | 2026-12-09 | Validation vs published 2026 (6.1) | Matched 61 items to the 2026 Highlights Report; **caught its own bugs**: read the wrong column (% negative) at first, then Python's round-half-to-even and double rounding made 5–6 items look 1 pt off | Added the 2026 Overall results PDF, which settled the open question | 61 of 61 items, responses (149,668) and engagement (74) match APSC – the 2025→2026 dip is real, not method |
 | 2026-12-09 | Insights summary (6.2) | Drafted `docs/07_insights_summary.md` with options A–D and a draft lean | **Owns the recommendation and claim wording** (☐ sign-off boxes) | Every number traced to a gold table, notes or the published reports |
+| 2026-12-09 | README (7.1) | Drafted the README, the AI-use table and the "role of the DA" section from logged evidence | Reviews the framing and the opinion in the DA-role section | Every example in the DA-role table traced to an entry above |
 
 ## Patterns so far
 - **AI was fastest at:** profiling hundreds of columns, writing and running SQL, sensitivity checks, searching documentation.
