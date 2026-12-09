@@ -1,0 +1,98 @@
+item,measure,category,wording,value_2025,value_2026,value_2026_rounded,change_pts,n_2026,flag
+q19c,% positive,Agree/Strongly agree,"Overall, I am satisfied with my job",77,74.5,74,-3,147557,2-4 pts
+q18b,% positive,Agree/Strongly agree,I am proud to work in my agency,81,78.7,79,-2,148127,2-4 pts
+q18c,% positive,Agree/Strongly agree,I would recommend my agency as a good place to work,77,73.9,74,-3,148127,2-4 pts
+q18d,% positive,Agree/Strongly agree,I believe strongly in the purpose and objectives of my agency,88,86.5,87,-1,148131,within rounding (0-1)
+q18a,% positive,Agree/Strongly agree,I feel a strong personal attachment to my agency,65,63.0,63,-2,148088,2-4 pts
+q18e,% positive,Agree/Strongly agree,I feel committed to my agency's goals,88,85.8,86,-2,148115,2-4 pts
+q19a,% positive,Agree/Strongly agree,I suggest ideas to improve our way of doing things,86,86.9,87,1,147511,within rounding (0-1)
+q19b,% positive,Agree/Strongly agree,I am happy to go the 'extra mile' at work when required,91,88.8,89,-2,147632,2-4 pts
+q19d,% positive,Agree/Strongly agree,I work beyond what is required in my job to help my agency achieve its objectives,78,76.9,77,-1,147480,within rounding (0-1)
+q18f,% positive,Agree/Strongly agree,My agency really inspires me to do my best work every day,67,63.4,63,-4,148052,2-4 pts
+q22b,% positive,Agree/Strongly agree,My supervisor engages with staff on how to respond to future challenges,80,79.5,80,0,146080,within rounding (0-1)
+q22i,% positive,Agree/Strongly agree,"My supervisor invites a range of views, including those different to their own",83,82.2,82,-1,146102,within rounding (0-1)
+q22d,% positive,Agree/Strongly agree,My supervisor encourages my team to regularly review and improve our work,83,82.3,82,-1,146148,within rounding (0-1)
+q22e,% positive,Agree/Strongly agree,My supervisor is invested in my development,78,77.1,77,-1,146185,within rounding (0-1)
+q22h,% positive,Agree/Strongly agree,My supervisor ensures that my workgroup delivers on what we are responsible for,88,87.7,88,0,146173,within rounding (0-1)
+q22f,% positive,Agree/Strongly agree,My supervisor provides me with helpful feedback to improve my performance,79,78.2,78,-1,146156,within rounding (0-1)
+q30c,% positive,Agree/Strongly agree,My immediate supervisor encourages me,78,76.9,77,-1,144664,within rounding (0-1)
+q22g,% positive,Agree/Strongly agree,My supervisor actively ensures that everyone can be included in workplace activities,85,84.0,84,-1,146099,within rounding (0-1)
+q24c,% positive,Agree/Strongly agree,My SES manager clearly articulates the direction and priorities for our area,71,69.5,69,-2,144181,2-4 pts
+q24d,% positive,Agree/Strongly agree,My SES manager promotes cooperation within and between agencies,70,67.8,68,-2,143907,2-4 pts
+q24e,% positive,Agree/Strongly agree,My SES manager encourages innovation and creativity,68,66.5,66,-2,144091,2-4 pts
+q24g,% positive,Agree/Strongly agree,My SES manager creates an environment that enables us to deliver our best,68,65.2,65,-3,144100,2-4 pts
+q25a,% positive,Agree/Strongly agree,"In my agency, the SES work as a team",58,55.2,55,-3,132563,2-4 pts
+q25b,% positive,Agree/Strongly agree,"In my agency, the SES clearly articulate the direction and priorities for our agency",67,63.9,64,-3,139348,2-4 pts
+q24h,% positive,Agree/Strongly agree,My SES manager routinely promotes the use of data and evidence to deliver outcomes,69,68.5,69,0,143804,within rounding (0-1)
+q22a,% positive,Agree/Strongly agree,My supervisor communicates effectively,81,80.5,80,-1,146288,within rounding (0-1)
+q24a,% positive,Agree/Strongly agree,My SES manager communicates effectively,71,69.7,70,-1,144301,within rounding (0-1)
+q26b,% positive,Agree/Strongly agree,Internal communication within my agency is effective,62,58.5,59,-3,145260,2-4 pts
+q20h,% positive,Agree/Strongly agree,"When changes occur, the impacts are communicated well within my workgroup",67,65.2,65,-2,146829,2-4 pts
+q30g,% positive,Agree/Strongly agree,Staff are consulted about change at work,52,48.9,49,-3,144509,2-4 pts
+q26e,% positive,Agree/Strongly agree,Change is managed well in my agency,48,43.6,44,-4,145218,2-4 pts
+q28c,% positive,Agree/Strongly agree,People are recognised for coming up with new and innovative ways of working,64,62.8,63,-1,144802,within rounding (0-1)
+q28d,% positive,Agree/Strongly agree,My agency inspires me to come up with new or better ways of doing things,59,57.1,57,-2,144758,2-4 pts
+q28e,% positive,Agree/Strongly agree,My agency recognises and supports the notion that failure is a part of innovation,51,50.3,50,-1,144473,within rounding (0-1)
+q29c,% positive,Agree/Strongly agree,My agency does a good job of promoting health and wellbeing,71,67.9,68,-3,144894,2-4 pts
+q29d,% positive,Agree/Strongly agree,I think my agency cares about my health and wellbeing,69,65.2,65,-4,144932,2-4 pts
+q29e,% positive,Agree/Strongly agree,I believe my immediate supervisor cares about my health and wellbeing,87,86.7,87,0,144980,within rounding (0-1)
+q30d,% positive,Agree/Strongly agree,I receive the respect I deserve from my colleagues at work,82,80.5,80,-2,144745,2-4 pts
+q26d,% positive,Agree/Strongly agree,My agency supports and actively promotes an inclusive workplace culture,84,82.2,82,-2,145286,2-4 pts
+q26g,% positive,Agree/Strongly agree,I am supported to use my expertise to provide frank and fearless advice,70,67.9,68,-2,145118,2-4 pts
+q20e,% positive,Agree/Strongly agree,The people in my workgroup demonstrate stewardship,77,76.5,76,-1,146358,within rounding (0-1)
+q26f,% positive,Agree/Strongly agree,The culture in my agency supports people to act with integrity,81,79.1,79,-2,145305,2-4 pts
+q26c,% positive,Agree/Strongly agree,I believe strongly in the purpose and objectives of the APS,89,87.3,87,-2,145330,2-4 pts
+q26a,% positive,Agree/Strongly agree,I feel a strong personal attachment to the APS,68,66.9,67,-1,145263,within rounding (0-1)
+q20g,% positive,Agree/Strongly agree,My workgroup considers the people and businesses affected by what we do,85,83.6,84,-1,146567,within rounding (0-1)
+q20a,% positive,Agree/Strongly agree,The people in my workgroup value others’ individual skills and talents,83,82.4,82,-1,146809,within rounding (0-1)
+q20b,% positive,Agree/Strongly agree,People in my workgroup are comfortable checking with each other if they have questions about the right way to do something,89,87.8,88,-1,146909,within rounding (0-1)
+q20d,% positive,Agree/Strongly agree,The people in my workgroup are able to bring up problems and tough issues,80,78.9,79,-1,146724,within rounding (0-1)
+q19f,% positive,Agree/Strongly agree,I am satisfied with the recognition I receive for doing a good job,69,66.1,66,-3,147563,2-4 pts
+q19g,% positive,Agree/Strongly agree,"I am fairly remunerated (e.g. salary, superannuation) for the work that I do",66,61.3,61,-5,147621,5+ pts (worth attention)
+q19h,% positive,Agree/Strongly agree,"I am satisfied with my non-monetary employment conditions (e.g. leave, flexible work arrangements, other benefits)",85,82.9,83,-2,147647,2-4 pts
+q19i,% positive,Agree/Strongly agree,I am satisfied with the stability and security of my job,86,82.2,82,-4,147657,2-4 pts
+q26h,% positive,Agree/Strongly agree,I understand how my role contributes to achieving an outcome for the Australian public,93,91.9,92,-1,145467,within rounding (0-1)
+q30e,% positive,Agree/Strongly agree,I am clear what my duties and responsibilities are,84,83.3,83,-1,144887,within rounding (0-1)
+q30b,% positive,Agree/Strongly agree,I have a choice in deciding how I do my work,68,66.8,67,-1,144647,within rounding (0-1)
+q19k,% positive,Agree/Strongly agree,"Where appropriate, I am able to take part in decisions that affect my job",72,69.2,69,-3,147447,2-4 pts
+q20i,% positive,Agree/Strongly agree,"My workgroup has the appropriate skills, capabilities and knowledge to perform well",79,77.8,78,-1,146824,within rounding (0-1)
+q20j,% positive,Agree/Strongly agree,My workgroup has the tools and resources we need to perform well,60,57.2,57,-3,146743,2-4 pts
+q20f,% positive,Agree/Strongly agree,The people in my workgroup use time and resources efficiently,75,73.0,73,-2,146762,2-4 pts
+q19e,% positive,Agree/Strongly agree,My job gives me opportunities to utilise my skills,79,77.9,78,-1,147598,within rounding (0-1)
+q41,% positive,Agree/Strongly agree,"During the last 12 months, the formal learning I have accessed has improved my performance",59,56.5,57,-2,129258,2-4 pts
+q31,% in category,Excellent,Self-rated health,12,11.6,12,0,144758,within rounding (0-1)
+q31,% in category,Very good,Self-rated health,35,34.3,34,-1,144758,within rounding (0-1)
+q31,% in category,Good,Self-rated health,37,37.4,37,0,144758,within rounding (0-1)
+q31,% in category,Fair,Self-rated health,13,13.5,13,0,144758,within rounding (0-1)
+q31,% in category,Poor,Self-rated health,3,3.2,3,0,144758,within rounding (0-1)
+q36,% in category,Well above capacity - too much work,Workload vs capacity,17,17.6,18,1,144798,within rounding (0-1)
+q36,% in category,Slightly above capacity - lots of work to do,Workload vs capacity,39,39.4,39,0,144798,within rounding (0-1)
+q36,% in category,At capacity - about the right amount of work to do,Workload vs capacity,37,36.0,36,-1,144798,within rounding (0-1)
+q36,% in category,Slightly below capacity - available for more work,Workload vs capacity,6,5.7,6,0,144798,within rounding (0-1)
+q36,% in category,Well below capacity - not enough work,Workload vs capacity,1,1.3,1,0,144798,within rounding (0-1)
+q33,% in category,Always,Work stressful,5,5.1,5,0,144774,within rounding (0-1)
+q33,% in category,Often,Work stressful,23,23.6,24,1,144774,within rounding (0-1)
+q33,% in category,Sometimes,Work stressful,50,50.1,50,0,144774,within rounding (0-1)
+q33,% in category,Rarely,Work stressful,20,19.3,19,-1,144774,within rounding (0-1)
+q33,% in category,Never,Work stressful,2,2.0,2,0,144774,within rounding (0-1)
+q32,% in category,To a very large extent,Work emotionally demanding,7,7.8,8,1,144549,within rounding (0-1)
+q32,% in category,To a large extent,Work emotionally demanding,20,20.2,20,0,144549,within rounding (0-1)
+q32,% in category,Somewhat,Work emotionally demanding,39,38.8,39,0,144549,within rounding (0-1)
+q32,% in category,To a small extent,Work emotionally demanding,24,23.9,24,0,144549,within rounding (0-1)
+q32,% in category,To a very small extent,Work emotionally demanding,10,9.3,9,-1,144549,within rounding (0-1)
+q34,% in category,Strongly agree,I feel burned out by my work,7,8.4,8,1,144583,within rounding (0-1)
+q34,% in category,Agree,I feel burned out by my work,21,22.2,22,1,144583,within rounding (0-1)
+q34,% in category,Neither agree nor disagree,I feel burned out by my work,33,32.2,32,-1,144583,within rounding (0-1)
+q34,% in category,Disagree,I feel burned out by my work,31,29.8,30,-1,144583,within rounding (0-1)
+q34,% in category,Strongly disagree,I feel burned out by my work,8,7.4,7,-1,144583,within rounding (0-1)
+q43,% in category,I want to leave my position as soon as possible,Intention to stay/leave,8,8.9,9,1,143269,within rounding (0-1)
+q43,% in category,I want to leave my position within the next 12 months,Intention to stay/leave,21,20.7,21,0,143269,within rounding (0-1)
+q43,% in category,I want to stay working in my position for the next one to two years,Intention to stay/leave,39,38.1,38,-1,143269,within rounding (0-1)
+q43,% in category,I want to stay working in my position for at least the next three years,Intention to stay/leave,31,32.3,32,1,143269,within rounding (0-1)
+engagement_index,Index (0-100),Index,Employee Engagement Index score,75,74.0,74,-1,145110,within rounding (0-1)
+q34,Headline (combined categories),Strongly agree + Agree,Burnout: Agree + Strongly agree,28,30.6,31,3,144583,2-4 pts
+q33,Headline (combined categories),Always + Often,Work stressful: Always + Often,28,28.7,29,1,144774,within rounding (0-1)
+q32,Headline (combined categories),To a very large extent + To a large extent,Emotionally demanding: large + very large extent,27,28.0,28,1,144549,within rounding (0-1)
+q31,Headline (combined categories),Fair + Poor,Health: Fair + Poor,16,16.7,17,1,144758,within rounding (0-1)
+q36,Headline (combined categories),Well above capacity - too much work,Workload: well above capacity,17,17.6,18,1,144798,within rounding (0-1)
+q43,Headline (combined categories),I want to leave my position as soon as possible + I want to leave my position within the next 12 months,Want to leave within 12 months (ASAP + 12 months),29,29.6,30,1,143269,within rounding (0-1)

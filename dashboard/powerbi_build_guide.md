@@ -14,6 +14,7 @@
 | `gold_at_risk_by_group.csv` | group (115) | as above + `at_risk_pct`, `n_at_risk`, `sens_both_low_pct`, `sens_either_low_pct` |
 | `gold_driver_ranking.csv` | workplace condition (27) | `driver`, `theme`, `gap_pts`, `reach_pct`, `burnout_pct_present/absent`, `rank_by_gap` |
 | `gold_wellbeing_by_group.csv` | group (115) | `burnout_pct`, `stress_pct`, `demanding_pct`, `fair_poor_health_pct`, `q34_*` counts |
+| `comparison_2025_2026.csv` | item (98) | `item`, `measure`, `wording`, `value_2025`, `value_2026`, `change_pts`, `flag`, `n_2026` |
 | `gold_engagement_by_group.csv` | group (115) | `n_complete`, `engagement_index` (0–100 score, **not a %**), `say_score`, `stay_score`, `strive_score`, `engagement_burnt`, `engagement_not_burnt`, `burnout_pct`, `rank_lowest_in_breakdown` |
 
 ## 1. Load the data (5 min)
@@ -104,6 +105,13 @@ Add `n_valid` to **Tooltips** on every bar – a reader should always be able to
 
 Set the X-axis of every engagement bar to start at **0** (or state clearly that it doesn't) – the groups differ by a few points and a cropped axis exaggerates that.
 
+**Add to Page 4 – "Compared with 2025"** (from `comparison_2025_2026.csv`):
+| Visual | Fields | Filters |
+|---|---|---|
+| Table | `wording`, `value_2025`, `value_2026`, `change_pts` | `measure` = "Headline (combined categories)" or `item` = "engagement_index" |
+| Bar – "Biggest falls in % positive" | Y: `wording`, X: `change_pts` | `measure` = "% positive", Top N = 8 by `change_pts` ascending |
+| Text box | "2025 = APSC published (whole numbers); 2026 = our calculation from the open dataset. Changes of ±1 can be rounding. 60 of 61 items are slightly lower – pending a check against the published 2026 report." | – |
+
 ### Page 5 (optional, recommended for the portfolio) – "How this was built"
 Text + simple table from `docs/ai_collaboration_log.md`: *what AI did · what I decided · what verification caught*
 (e.g. denominator choice 30.6% vs 45.1%; silent `'Strongly Agree'` bug; at-risk range 2.0–6.6%).
@@ -119,6 +127,7 @@ Text + simple table from `docs/ai_collaboration_log.md`: *what AI did · what I 
 | Engagement index (overall) | **74.0** (n = 145,110 who answered all 10 items; published APS figure 74) |
 | SES engagement | **85.3** |
 | Engagement, burnt out vs not | **67.2** vs **77.0** |
+| Burnout 2025 → 2026 | **28 → 30.6** (change +3 after rounding) |
 
 Take screenshots of each page (**File → Export → PDF** or Windows Snipping Tool) into `dashboard/screenshots/` and save the
 `.pbix` as `dashboard/APS_Workforce_Health.pbix`.
