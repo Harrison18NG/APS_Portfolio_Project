@@ -18,6 +18,14 @@ The data dictionary and questionnaire in this repository are APSC documents, inc
 
 ## Privacy rules applied
 1. **n<10 suppression:** no figure is shown for any group with fewer than 10 respondents (APSC reporting rule).
-2. **No re-identification:** no attempt to identify individuals, and no combining of cuts that would expose small groups.
+2. **No re-identification:** no attempt to identify individuals; no other data is joined to the census.
+   **Known, accepted residual risk – differencing:** because the gold tables publish both totals and sub-groups, a suppressed
+   cell can be worked out by subtraction (parent total − visible sibling rows). Checked 2026-12-09: in the burnout, at-risk,
+   wellbeing and engagement tables all 16 suppressed cells are recoverable this way (e.g. SES total minus the stated SES gender
+   rows reveals the single SES non-binary respondent's burnout answer). It involves about 19 people, 10 of them the same
+   "age and classification not stated" group. Accepted because the source is APSC's public, de-identified respondent-level file
+   (the Explanatory guide states de-identified datasets are uploaded to data.gov.au), so these values can already be computed
+   from the public data and the tables reveal nothing new; no agency is identifiable. Secondary suppression or rounding were
+   rejected: they would hide large groups or break reconciliation to known totals (44,234 burnt out; 8,369 at risk).
 3. **Sensitive sections** (discrimination, bullying/harassment, corruption) are out of scope except as aggregate context.
 4. Only the published open data is used; no other data is joined to it.

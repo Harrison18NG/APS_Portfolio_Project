@@ -4,14 +4,14 @@
 *Status: **DRAFT – every claim marked ☐ needs the analyst's (Harry's) sign-off on wording** before release.*
 
 ## The answer in one line
-☐ **About 3 in 10 APS staff feel burnt out (30.6%), and it is driven by workload far more than by who people are –
-so wellbeing money will do most good aimed at workload, focused first on EL and under-40 staff.**
+☐ **About 3 in 10 APS staff feel burnt out (30.6%), and it is far more strongly associated with workload than with who people are –
+so workload is where wellbeing money is most likely to matter (this is association, so pilot and measure), focused first on EL and under-40 staff.**
 
 ## What we found
 1. ☐ **Burnout is common and slightly worse than last year.** 30.6% agree or strongly agree "I feel burned out by my work"
    (44,234 of 144,583 who answered), up from 28% in 2025 (about +2 to +3 points; the 2025 figure is rounded).
-2. ☐ **Workload is the strongest signal.** Staff facing unrealistic time pressures are burnt out at **68%** vs **10%** for those who
-   aren't – a 58-point gap. The four largest gaps (of 27 conditions tested) all describe the same problem: too much to do.
+2. ☐ **Workload is the strongest signal.** Staff who always or often face unrealistic time pressures are burnt out at **68%**,
+   vs **10%** for those who rarely or never do – a 58-point gap. The four largest gaps (of 27 conditions tested) all describe the same problem: too much to do.
    Together they touch about **1 in 4 staff each** (18–28%).
 3. ☐ **Who people are matters much less.** Burnout differs by level, age and gender, but the gaps (2–16 points) are small in
    statistical terms (effect size ≤ 0.34 vs ≈ 1.3 for workload). Highest: EL **34.1%**, under-40s **33.3%**, non-binary staff **45.6%**.
@@ -21,7 +21,8 @@ so wellbeing money will do most good aimed at workload, focused first on EL and 
 5. ☐ **Perceived agency care is slipping.** "I think my agency cares about my health and wellbeing" fell from 69% to **65%** positive –
    part of a small, broad dip: 56 of 61 comparable items fell since 2025, none rose (APSC's published 2026 report).
    Engagement eased 75 → **74**.
-6. ☐ **Burnt-out staff are less engaged** (engagement index 67 vs 77) – burnout is a performance issue as well as a wellbeing one.
+6. ☐ **Burnt-out staff are less engaged** (engagement index 67.2 vs 77.0; n=43,422 vs 98,492) – so burnout may matter for performance as well as wellbeing
+   (association only).
 
 ## Where to put the money – options (☐ the recommendation is the analyst's decision)
 | Option | Why | Reach | Trade-off |

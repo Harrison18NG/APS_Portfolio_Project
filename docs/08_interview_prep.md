@@ -11,7 +11,7 @@ Practise saying each one in about 60 seconds. Don't memorise the wording: know t
 > burnout highest, who is most at risk, what goes with burnout, and how wellbeing varies. I cleaned the 2026 APS Census open data in
 > Databricks using raw, clean and summary layers, built five summary tables, tested the differences statistically, compared
 > with 2025, and checked my figures against APSC's published 2026 report. All 61 items I compared matched. The answer: about 3 in 10
-> staff are burnt out (30.6%), and it follows workload far more than demographics. *(README, docs/01, docs/07)*
+> staff are burnt out (30.6%), and it is far more strongly linked to workload than to demographics. *(README, docs/01, docs/07)*
 
 ### 2. "Why did you measure burnout the way you did?"
 **Point:** a direct question, and a denominator chosen on purpose.
@@ -38,12 +38,12 @@ Practise saying each one in about 60 seconds. Don't memorise the wording: know t
 **Point:** significance vs effect size.
 > Yes, with ~145,000 people almost every gap has p < 0.001. So I reported effect sizes. By level, age and gender, Cramér's V is ≤ 0.08
 > (negligible) and the largest Cohen's h is 0.34 (small). Workload conditions have h ≈ 1.2–1.3 (large). That contrast is the finding:
-> who you are matters far less than how much work you have. *(docs/05, analysis/stats_tests.py)*
+> who you are is far less strongly linked to burnout than how much work you have. *(docs/05, analysis/stats_tests.py)*
 
 ### 6. "Does workload *cause* burnout?"
 **Point:** associations, not causes, and why.
 > I can't say that from this data. It's one survey at one point in time, and burnt-out people may also rate their workload worse.
-> What I can say is that staff facing unrealistic time pressures report burnout at 68% vs 10% for those who don't. That 58-point
+> What I can say is that staff who always or often face unrealistic time pressures report burnout at 68%, vs 10% for those who rarely or never do. That 58-point
 > gap is the largest of 27 conditions I tested. It tells the Secretary where to look, not proof of what will work. *(docs/05)*
 
 ### 7. "How do you know your numbers are right?"

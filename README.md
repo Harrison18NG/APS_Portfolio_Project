@@ -3,8 +3,8 @@
 **Question:** How healthy is the Australian Public Service workforce, and where should the Secretary target wellbeing investment first?
 
 **Answer (draft, pending analyst sign-off):** About **3 in 10 staff feel burnt out (30.6%)**, slightly up on 2025 (28%).
-Burnout follows **workload** far more than who people are: staff facing unrealistic time pressures are burnt out at **68% vs 10%**
-for those who aren't, while gaps by level, age and gender are small (2–16 points). **5.9%** of staff are burnt out, don't feel their
+Burnout is far more strongly linked to **workload** than to who people are: staff who always or often face unrealistic time pressures
+are burnt out at **68%**, vs **10%** for those who rarely or never do, while gaps by level, age and gender are small (2–16 points). **5.9%** of staff are burnt out, don't feel their
 agency cares about their wellbeing, and plan to leave within a year. The largest numbers are EL and under-40 staff; the highest rates are among
 gender-diverse staff. → One-page summary: [`docs/07_insights_summary.md`](docs/07_insights_summary.md)
 
@@ -101,5 +101,8 @@ So the analyst's job shifts from *making charts* to:
 Source: **2026 APS Employee Census**, Australian Public Service Commission – open dataset, data dictionary, questionnaire,
 Explanatory guide and the 2025/2026 APS Overall Highlights Reports (copies in the repo root). Licensed under
 [Creative Commons Attribution 3.0 Australia (CC BY 3.0 AU)](https://creativecommons.org/licenses/by/3.0/au/). This analysis is
-not endorsed by the APSC. `APS-Employee-Census-Showcase-5-SQL-Analyses.ipynb` is an earlier learning notebook. It uses a
-different denominator (it includes blanks), so its rates differ from the ones above.
+not endorsed by the APSC. `APS-Employee-Census-Showcase-5-SQL-Analyses.ipynb` is an earlier learning notebook, kept for history; the SQL
+pipeline above is the source of truth. Its burnout and satisfaction rates match the pipeline. Known issues, now corrected or flagged
+in the notebook: it read `q33` ("How often do you find your work stressful?") as work-life balance, so its risk score pointed the
+wrong way; it used `q44` (a follow-up asked only of people planning to leave) as intention to leave instead of `q43`; its
+gender and age shares (Analysis 2) use all rows as the base; and its outputs were typed in rather than saved.

@@ -38,6 +38,6 @@ Each step has a number it must reproduce. If it doesn't, stop.
 
 ## Rules applied everywhere
 - Denominator = valid answers (blanks and "Do not know" / "Not applicable" / "Prefer not to say" excluded; neutral kept).
-- Groups with n < 10 suppressed (`suppressed = true`, values NULL); "Not stated" / "Prefer not to say" shown but not ranked.
+- Groups with n < 10 suppressed (`suppressed = true`; rates and outcome counts NULL, group size kept); "Not stated" / "Prefer not to say" shown but not ranked.
 - Rounding: whole-number comparisons use round-half-up (APSC convention), applied to unrounded values.
 - `aps_dataset` is never modified; all cleaning happens in `silver_responses`.
