@@ -1,0 +1,116 @@
+breakdown,agency_size,classification,age_band,gender,n_q34,suppressed,burnout_pct,stress_pct,demanding_pct,fair_poor_health_pct,n_q33,n_q32,n_q31,q34_strongly_agree,q34_agree,q34_neutral,q34_disagree,q34_strongly_disagree
+Agency size x Age,Small (Less than 250 employees),All,Under 40 years,All,1648,false,32.6,28.0,25.0,15.4,1649,1646,1648,163,374,432,522,157
+Agency size x Gender,"Large (1,001 or more employees)",All,All,Non-binary,728,false,45.3,37.1,36.1,35.1,731,731,726,129,201,203,160,35
+Agency size x Classification,"Medium (251 to 1,000 employees)",Not stated,All,All,4,true,,,,,4,4,4,,,,,
+Agency size x Classification,"Medium (251 to 1,000 employees)",Trainee/Graduate/Cadet/APS,All,All,7133,false,25.9,22.1,20.2,16.2,7144,7123,7137,526,1325,2238,2287,757
+Agency size x Gender,Small (Less than 250 employees),All,All,Prefer not to say,227,false,49.8,45.8,39.9,26.8,227,228,228,41,72,66,39,9
+Classification x Age,All,SES,Under 40 years,All,275,false,37.1,42.3,38.7,8.4,274,274,274,22,80,72,83,18
+Age x Gender,All,All,40-54 years,Prefer not to say,752,false,41.5,38.6,38.8,23.6,754,753,753,87,225,282,131,27
+Agency size x Gender,Small (Less than 250 employees),All,All,Woman or female,2532,false,32.0,31.3,27.7,15.6,2532,2528,2534,258,551,690,813,220
+Classification x Age,All,Trainee/Graduate/Cadet/APS,Prefer not to say,All,4165,false,38.5,35.5,34.6,22.2,4192,4166,4175,560,1042,1438,865,260
+Classification x Gender,All,Trainee/Graduate/Cadet/APS,All,Man or male,31530,false,27.6,23.7,24.0,16.2,31554,31513,31549,2448,6248,10413,9520,2901
+Age x Gender,All,All,40-54 years,Man or male,21909,false,29.4,27.9,28.2,15.8,21925,21894,21919,1640,4808,7363,6487,1611
+Age x Gender,All,All,Not stated,I use a different term,4,true,,,,,4,4,4,,,,,
+Classification,All,EL,All,All,50316,false,34.1,32.2,29.3,15.5,50368,50345,50354,4623,12534,15549,14879,2731
+Classification x Age,All,Trainee/Graduate/Cadet/APS,40-54 years,All,32771,false,27.3,26.8,28.6,17.2,32830,32727,32843,2296,6662,11263,9824,2726
+Classification x Gender,All,SES,All,Woman or female,1879,false,26.5,34.0,38.0,9.3,1882,1881,1883,115,382,590,660,132
+Classification x Gender,All,Not stated,All,Non-binary,3,true,,,,,3,3,3,,,,,
+Agency size x Classification,Small (Less than 250 employees),Not stated,All,All,1,true,,,,,1,1,1,,,,,
+Agency size x Gender,"Large (1,001 or more employees)",All,All,Man or male,46786,false,29.4,26.4,26.0,15.6,46819,46782,46815,3739,10036,15390,13949,3672
+Classification x Gender,All,Trainee/Graduate/Cadet/APS,All,Prefer not to say,3304,false,42.9,38.9,37.0,24.9,3328,3312,3303,496,923,1118,612,155
+Age x Gender,All,All,Under 40 years,Man or male,21176,false,32.3,26.5,24.2,14.2,21176,21173,21185,2068,4766,6456,6120,1766
+Age x Gender,All,All,Prefer not to say,Woman or female,2183,false,34.5,32.6,33.0,18.0,2190,2179,2196,235,518,735,556,139
+Age x Gender,All,All,Not stated,Man or male,1,true,,,,,1,1,1,,,,,
+Classification x Age,All,Trainee/Graduate/Cadet/APS,Under 40 years,All,39345,false,31.4,26.3,25.0,17.6,39367,39338,39379,3776,8579,12065,11541,3384
+Classification x Age,All,EL,Prefer not to say,All,2891,false,43.5,40.4,37.8,22.0,2895,2889,2893,420,838,904,607,122
+Age x Gender,All,All,Under 40 years,I use a different term,116,false,52.6,40.5,37.9,45.7,116,116,116,23,38,31,16,8
+Classification x Gender,All,SES,All,Prefer not to say,44,false,54.5,47.7,54.5,22.7,44,44,44,8,16,9,8,3
+Agency size x Age,Small (Less than 250 employees),All,Not stated,All,1,true,,,,,1,1,1,,,,,
+Agency size x Age,"Large (1,001 or more employees)",All,55 years or older,All,20308,false,23.3,24.8,26.7,16.6,20348,20305,20344,1037,3703,7135,6726,1707
+Classification x Gender,All,Trainee/Graduate/Cadet/APS,All,Non-binary,677,false,45.2,36.4,34.6,35.6,679,680,677,117,189,183,154,34
+Classification x Gender,All,Not stated,All,Man or male,1,true,,,,,1,1,1,,,,,
+Agency size,Small (Less than 250 employees),All,All,All,4192,false,31.6,29.9,26.9,16.2,4194,4190,4194,406,919,1179,1331,357
+Agency size,"Large (1,001 or more employees)",All,All,All,127053,false,30.6,28.7,28.3,16.8,127232,127029,127223,10631,28277,41251,37617,9277
+Agency size x Classification,"Large (1,001 or more employees)",EL,All,All,42547,false,33.8,31.9,29.0,15.5,42601,42576,42586,3827,10543,13265,12621,2291
+Agency size x Age,"Large (1,001 or more employees)",All,Not stated,All,5,true,,,,,5,5,5,,,,,
+Classification x Age,All,Trainee/Graduate/Cadet/APS,55 years or older,All,14590,false,22.5,23.7,25.8,17.3,14619,14577,14610,707,2570,5189,4743,1381
+Classification x Gender,All,Trainee/Graduate/Cadet/APS,All,Woman or female,55189,false,28.4,27.2,27.8,17.7,55276,55133,55307,4244,11453,18190,16653,4649
+Age x Gender,All,All,55 years or older,Woman or female,13232,false,23.4,25.8,27.8,15.4,13265,13225,13268,664,2428,4551,4427,1162
+Classification x Gender,All,SES,All,Non-binary,1,true,,,,,1,1,1,,,,,
+Classification,All,Not stated,All,All,10,false,60.0,70.0,80.0,20.0,10,10,10,2,4,2,2,0
+Agency size x Age,Small (Less than 250 employees),All,55 years or older,All,578,false,22.5,22.6,20.4,12.3,579,579,579,25,105,169,220,59
+Classification x Gender,All,Trainee/Graduate/Cadet/APS,All,I use a different term,171,false,43.3,37.4,35.3,40.4,171,170,171,34,40,51,34,12
+Agency size x Classification,Small (Less than 250 employees),EL,All,All,1990,false,37.9,36.7,33.7,16.4,1989,1988,1989,233,521,535,584,117
+Agency size x Classification,"Large (1,001 or more employees)",Not stated,All,All,5,true,,,,,5,5,5,,,,,
+Agency size x Age,"Large (1,001 or more employees)",All,40-54 years,All,53853,false,29.8,29.3,29.7,16.3,53929,53828,53931,4045,12017,17817,16215,3759
+Agency size x Age,Small (Less than 250 employees),All,Prefer not to say,All,291,false,44.7,43.5,37.3,22.0,294,295,296,48,82,90,56,15
+Agency size x Gender,"Large (1,001 or more employees)",All,All,Woman or female,74634,false,30.3,29.4,29.0,16.8,74757,74608,74783,5985,16636,24052,22606,5355
+Classification x Age,All,EL,Under 40 years,All,14447,false,38.5,34.7,29.1,14.2,14464,14458,14464,1602,3965,4175,3989,716
+Age x Gender,All,All,Under 40 years,Prefer not to say,600,false,45.2,37.3,32.8,28.0,604,604,599,100,171,176,127,26
+Age x Gender,All,All,55 years or older,Non-binary,40,false,37.5,25.0,37.5,30.0,40,40,40,6,9,12,10,3
+Agency size x Gender,"Medium (251 to 1,000 employees)",All,All,I use a different term,23,false,43.5,47.8,26.1,26.1,23,23,23,3,7,7,3,3
+Agency size x Gender,Small (Less than 250 employees),All,All,Man or male,1388,false,27.6,24.9,23.3,15.1,1390,1389,1387,100,283,413,467,125
+Agency size x Gender,"Large (1,001 or more employees)",All,All,I use a different term,195,false,44.6,40.0,42.3,39.0,195,194,195,39,48,54,43,11
+Age x Gender,All,All,Not stated,Non-binary,3,true,,,,,3,3,3,,,,,
+Classification x Age,All,SES,Prefer not to say,All,100,false,32.0,36.0,42.0,13.1,100,100,99,10,22,31,28,9
+Classification x Age,All,SES,55 years or older,All,631,false,18.4,27.1,35.9,8.7,631,632,631,23,93,183,270,62
+Age x Gender,All,All,Prefer not to say,Man or male,918,false,30.3,28.4,29.1,17.5,924,921,925,74,204,342,225,73
+Age x Gender,All,All,55 years or older,Prefer not to say,163,false,31.9,30.5,30.7,20.1,164,163,164,14,38,61,40,10
+Age,All,All,Not stated,All,10,false,60.0,70.0,80.0,20.0,10,10,10,2,4,2,2,0
+Age x Gender,All,All,55 years or older,I use a different term,11,false,36.4,54.5,36.4,36.4,11,11,11,2,2,4,2,1
+Agency size x Gender,"Medium (251 to 1,000 employees)",All,All,Non-binary,88,false,48.9,41.4,34.1,35.2,87,88,88,21,22,23,19,3
+Age x Gender,All,All,Prefer not to say,I use a different term,24,false,29.2,25.0,43.5,20.8,24,23,24,4,3,9,6,2
+Agency size x Gender,Small (Less than 250 employees),All,All,I use a different term,8,true,,,,,8,8,8,,,,,
+Agency size x Classification,Small (Less than 250 employees),Trainee/Graduate/Cadet/APS,All,All,2036,false,26.1,23.1,19.8,16.5,2039,2036,2040,158,373,603,683,219
+Agency size x Age,"Large (1,001 or more employees)",All,Under 40 years,All,46815,false,33.5,28.7,26.4,16.8,46852,46822,46861,4714,10950,14282,13387,3482
+Age x Gender,All,All,55 years or older,Man or male,9170,false,22.5,22.3,23.7,17.5,9179,9174,9168,449,1617,3234,3092,778
+Classification x Gender,All,Not stated,All,I use a different term,4,true,,,,,4,4,4,,,,,
+Agency size x Age,"Medium (251 to 1,000 employees)",All,55 years or older,All,1730,false,20.8,20.7,22.3,13.4,1732,1729,1728,73,286,558,625,188
+Agency size x Gender,"Medium (251 to 1,000 employees)",All,All,Man or male,5000,false,29.4,26.7,24.9,14.5,4996,4992,4996,392,1076,1592,1509,431
+Age x Gender,All,All,Prefer not to say,Prefer not to say,4014,false,45.9,42.3,39.1,25.1,4032,4015,4005,674,1170,1283,710,177
+Age,All,All,40-54 years,All,60734,false,29.8,29.2,29.4,16.2,60813,60701,60813,4621,13462,19989,18370,4292
+Gender,All,All,All,Prefer not to say,5531,false,44.8,40.9,38.1,25.1,5556,5537,5523,875,1605,1802,1009,240
+Agency size x Classification,Small (Less than 250 employees),SES,All,All,165,false,24.2,32.7,32.7,11.0,165,165,164,15,25,41,63,21
+Age x Gender,All,All,40-54 years,I use a different term,71,false,35.2,38.0,38.0,31.0,71,71,71,13,12,18,24,4
+Agency size x Gender,Small (Less than 250 employees),All,All,Non-binary,37,false,43.2,32.4,32.4,29.7,37,37,37,5,11,9,10,2
+Age,All,All,Prefer not to say,All,7156,false,40.4,37.5,36.0,22.0,7187,7155,7167,990,1902,2373,1500,391
+Gender,All,All,All,I use a different term,226,false,44.7,39.8,39.6,37.6,226,225,226,44,57,62,48,15
+Agency size x Classification,"Medium (251 to 1,000 employees)",EL,All,All,5779,false,35.2,33.6,30.3,15.5,5778,5781,5779,563,1470,1749,1674,323
+Agency size x Classification,"Medium (251 to 1,000 employees)",SES,All,All,422,false,27.3,37.7,44.1,10.5,422,422,421,22,93,120,146,41
+Agency size x Age,"Medium (251 to 1,000 employees)",All,Under 40 years,All,5604,false,32.5,28.2,24.2,15.9,5604,5602,5608,523,1300,1598,1704,479
+Agency size x Gender,"Medium (251 to 1,000 employees)",All,All,Woman or female,7633,false,28.9,26.9,24.6,15.7,7643,7632,7643,600,1608,2302,2466,657
+Classification x Age,All,Not stated,Not stated,All,10,false,60.0,70.0,80.0,20.0,10,10,10,2,4,2,2,0
+Classification x Gender,All,EL,All,I use a different term,51,false,45.1,43.1,49.0,29.4,51,51,51,8,15,11,14,3
+Gender,All,All,All,Woman or female,84799,false,30.2,29.2,28.6,16.7,84932,84768,84960,6843,18795,27044,25885,6232
+Classification x Age,All,EL,55 years or older,All,7395,false,24.8,25.6,26.1,15.0,7409,7404,7410,405,1431,2490,2558,511
+Age x Gender,All,All,Under 40 years,Woman or female,31545,false,33.5,29.6,27.1,17.6,31577,31544,31587,3087,7476,9483,9208,2291
+Age x Gender,All,All,Under 40 years,Non-binary,630,false,46.8,38.6,34.0,36.8,632,633,630,122,173,166,142,27
+Age x Gender,All,All,Not stated,Prefer not to say,2,true,,,,,2,2,2,,,,,
+Agency size x Gender,"Large (1,001 or more employees)",All,All,Prefer not to say,4710,false,44.5,40.6,38.4,25.2,4730,4714,4704,739,1356,1552,859,204
+Classification x Age,All,SES,40-54 years,All,2380,false,26.4,34.4,39.7,9.5,2383,2380,2383,129,500,746,821,184
+Agency size,"Medium (251 to 1,000 employees)",All,All,All,13338,false,30.0,27.6,25.3,15.7,13348,13330,13341,1111,2890,4108,4108,1121
+Age,All,All,55 years or older,All,22616,false,23.1,24.4,26.2,16.3,22659,22613,22651,1135,4094,7862,7571,1954
+Classification x Gender,All,EL,All,Prefer not to say,2181,false,47.5,43.8,39.6,25.3,2182,2179,2174,371,665,675,388,82
+Agency size x Age,"Large (1,001 or more employees)",All,Prefer not to say,All,6072,false,40.2,37.2,36.0,22.0,6098,6069,6082,833,1605,2016,1289,329
+Classification x Gender,All,SES,All,Man or male,1462,false,24.5,33.1,39.9,9.0,1461,1460,1459,61,297,433,534,137
+Age,All,All,Under 40 years,All,54067,false,33.3,28.6,26.2,16.7,54105,54070,54117,5400,12624,16312,15613,4118
+Agency size x Gender,"Medium (251 to 1,000 employees)",All,All,Prefer not to say,594,false,45.8,41.4,35.8,23.5,599,595,591,95,177,184,111,27
+Classification x Gender,All,EL,All,Man or male,20181,false,32.6,30.1,27.7,14.8,20189,20189,20189,1722,4850,6549,5870,1190
+Classification x Gender,All,EL,All,Woman or female,27731,false,34.1,32.9,29.6,15.2,27774,27754,27770,2484,6960,8264,8572,1451
+Age x Gender,All,All,40-54 years,Woman or female,37839,false,29.7,29.8,29.8,16.3,37900,37820,37909,2857,8373,12275,11694,2640
+Overall,All,All,All,All,144583,false,30.6,28.7,28.0,16.7,144774,144549,144758,12148,32086,46538,43056,10755
+Agency size x Classification,"Large (1,001 or more employees)",SES,All,All,2799,false,25.9,33.2,38.6,9.1,2801,2799,2802,147,577,871,993,211
+Agency size x Age,"Medium (251 to 1,000 employees)",All,40-54 years,All,5207,false,28.7,27.7,25.9,15.4,5213,5204,5212,406,1087,1684,1623,407
+Agency size x Age,"Medium (251 to 1,000 employees)",All,Not stated,All,4,true,,,,,4,4,4,,,,,
+Classification,All,Trainee/Graduate/Cadet/APS,All,All,90871,false,28.8,26.5,26.9,17.6,91008,90808,91007,7339,18853,29955,26973,7751
+Gender,All,All,All,Man or male,53174,false,29.4,26.4,25.9,15.5,53205,53163,53198,4231,11395,17395,15925,4228
+Agency size x Classification,"Large (1,001 or more employees)",Trainee/Graduate/Cadet/APS,All,All,81702,false,29.1,26.9,27.6,17.8,81825,81649,81830,6655,17155,27114,24003,6775
+Gender,All,All,All,Non-binary,853,false,45.6,37.3,35.7,34.9,855,856,851,155,234,235,189,40
+Classification,All,SES,All,All,3386,false,26.0,33.7,39.0,9.4,3388,3386,3387,184,695,1032,1202,273
+Agency size x Age,Small (Less than 250 employees),All,40-54 years,All,1674,false,31.5,32.0,29.2,17.4,1671,1669,1670,170,358,488,532,126
+Agency size x Age,"Medium (251 to 1,000 employees)",All,Prefer not to say,All,793,false,40.9,37.1,35.7,22.1,795,791,789,109,215,267,155,47
+Classification x Age,All,EL,40-54 years,All,25583,false,33.2,31.8,29.4,15.7,25600,25594,25587,2196,6300,7980,7725,1382
+Classification x Gender,All,EL,All,Non-binary,172,false,47.7,40.1,39.5,32.4,172,172,170,38,44,50,35,5
+Age x Gender,All,All,40-54 years,Non-binary,163,false,41.7,34.4,40.5,28.6,163,163,161,24,44,51,34,10
+Age x Gender,All,All,Prefer not to say,Non-binary,17,false,58.8,35.3,41.2,35.3,17,17,17,3,7,4,3,0
+Classification x Gender,All,Not stated,All,Prefer not to say,2,true,,,,,2,2,2,,,,,
