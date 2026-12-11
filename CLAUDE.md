@@ -70,7 +70,7 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
 - **2025 comparison (2026-12-09):** `docs/06_comparison_2025.md`, `analysis/compare_2025.py`. 60/61 items slightly lower – real vs method
   difference **resolved**: Harry added `2026 APS Overall results.pdf`; our 2026 % positive = published on 61/61 items → dip is real.
 - **Review fixes (2026-12-09):** engagement counts masked on suppressed rows; differencing risk documented in `docs/03`; causal wording
-  softened (README, docs/07, docs/08); notebook light-fixed (q33 = stress, q43, table name) and finished 2026-12-11 (n≥10, thresholds, limitations) – needs a re-run in Databricks to save outputs. PR `Testing_demo` → `main` pending Harry.
+  softened (README, docs/07, docs/08); notebook light-fixed (q33 = stress, q43, table name) and finished 2026-12-11 (n≥10, thresholds, limitations) – all queries verified via the CLI 2026-12-11; Harry to re-run in Databricks to save outputs in the file. PR `Testing_demo` → `main` pending Harry.
 - **Insights summary draft:** `docs/07_insights_summary.md` – awaiting Harry's sign-off on each ☐ claim and the recommendation.
 
 ## 5. Known data-quality facts (profiled 2026-12-03 – recheck if the table changes)
