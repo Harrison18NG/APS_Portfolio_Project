@@ -99,4 +99,5 @@ Be patient, explain plainly, define jargon. Do mechanical heavy lifting (big que
 - **Resume deep learning at:** drivers – "rate vs reach" recommendation question, then expanding the candidate
   driver list. Harry's open exercise: which single area would you fund first, using rate and reach?
 - Harry's data and dictionary/questionnaire are in the repo root (`2026-aps-employee-census-*.docx/.pdf`).
-- Tracker status at last check (revision 9): 0.1, 0.2, 1.1 Done; everything else To do.
+- Tracker status (revision 10, updated 2026-12-11): 0.1–4.4, 5.1, 6.1 Done; 6.2 and 7.1 In review (Harry's sign-off);
+  7.2 In progress; 5.2–5.4 (Power BI build), 6.3 and final review To do. 65% of planned hours done.
